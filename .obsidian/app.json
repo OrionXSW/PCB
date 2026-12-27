@@ -1,0 +1,17 @@
+{
+  "showLineNumber": true,
+  "foldHeading": true,
+  "spellcheck": false,
+  "openBehavior": "",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "showInlineTitle": false,
+  "newLinkFormat": "relative",
+  "pdfExportSettings": {
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "smartIndentList": false
+}
