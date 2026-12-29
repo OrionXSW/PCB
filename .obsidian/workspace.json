@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-封装选型与Datasheet速读.md",
+                "file": "03-硬件工具箱入门.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02-封装选型与Datasheet速读"
+              "title": "03-硬件工具箱入门"
             }
           }
         ]
@@ -140,8 +140,9 @@
   },
   "active": "403c4dedc38c08b4",
   "lastOpenFiles": [
-    "01-电路底层直觉与GND本质.md",
     "02-封装选型与Datasheet速读.md",
+    "03-硬件工具箱入门.md",
+    "01-电路底层直觉与GND本质.md",
     "00-嵌入式全栈硬件学习路线图.md",
     "Book/C++ Primer中文版.pdf",
     "Book/ReadNote_C++Primer.md",
